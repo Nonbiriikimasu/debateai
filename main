@@ -1,0 +1,18 @@
+# Debate AI 🎙️
+
+英語ディベートをサポートする、WebサイトとDiscordボットの統合プラットフォームです。
+
+## プロジェクト概要
+AIを活用して、ディベートの論題（Motion）に対する立論の作成、反駁、そして審判（Judge）を行います。
+
+## 主な機能
+- [cite_start]**AIディベーター**: 立場（賛成/反対）やスピーチの種類（立論/反駁/総括）に応じた論理的なスピーチの生成 [cite: 1, 12, 13]
+- **AIジャッジ**: 議論の内容を分析し、勝敗の判定とフィードバックを提供
+- **読み上げ機能 (TTS)**: 生成された論をボイスチャンネルで自動的に読み上げ
+- [cite_start]**Webダッシュボード**: 過去の対戦履歴の確認や設定管理（Next.js & Supabase）[cite: 1, 5, 6, 26]
+
+## 技術スタック
+- [cite_start]**Language**: Python (Discord Bot), TypeScript (Web App) [cite: 1]
+- [cite_start]**AI Engine**: Groq API (Llama 3 / Mixtral 等) [cite: 2, 18, 19]
+- [cite_start]**Database**: Supabase [cite: 5, 6, 23, 26]
+- **Library**: discord.py
